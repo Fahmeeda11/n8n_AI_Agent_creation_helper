@@ -1,3 +1,4 @@
+<img width="1521" height="640" alt="Screenshot 2025-10-18 053826" src="https://github.com/user-attachments/assets/a7222898-1cee-4bb7-be90-0ee08397c868" />
 # n8n_AI_Agent_creation_helper
 
 **Overview**
